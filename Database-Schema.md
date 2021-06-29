@@ -1,0 +1,1 @@
+![DB Schema](assets/db_schema.jpg)
