@@ -1,1 +1,1 @@
-![DB Schema](assets/db_schema.jpg)
+![](assets/db_schema.jpg)![
