@@ -1,1 +1,1 @@
-![](assets/db_schema.jpg)
+![](https://github.com/ZaviarBrown/nitroCode/blob/main/assets/db_schema.jpg)
