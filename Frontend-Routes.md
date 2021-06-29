@@ -18,3 +18,8 @@
 * This page will display a user's racing stats.
 
   * ```GET /profile:userId ```
+
+## ```/race```
+* This will display the prompt code and allow the user to test their typing speed
+
+ * ```GET /race```
